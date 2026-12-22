@@ -1,1 +1,1 @@
-window.BLAACK_CONFIG={enquiryEndpoint:""}; // Secure, verified server endpoint only.
+window.BLAACK_CONFIG={enquiryEndpoint:""}; // Secure HTTPS endpoint only. Do not include credentials in public front-end code.
