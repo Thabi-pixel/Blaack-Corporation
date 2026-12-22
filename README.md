@@ -1,14 +1,13 @@
-# Blaack Corporation website prototype
+# Blaack Corporation website (updated)
+Seven responsive pages, navigation, professional editorial photographs and SEO descriptions.
 
-Seven responsive HTML pages, navigation, SEO page descriptions and six original editorial visuals. To preview, open `index.html` or start any local static server.
+## Updates
+- Our Vision now contains the exact approved two-paragraph statement, without draft or approval notices.
+- Contact Us includes info@blaackcorporation.com and +27 69 326 2589 with clickable email and telephone links.
 
-## Important: before launch
-- This package was produced **without** access to the existing website backup or live GitHub/Cloudflare configuration. It has **not** changed the live website. Compare and merge carefully using a preview branch first, protecting existing DNS and build settings.
-- The vision statement on `vision.html` is a **draft**, not the previously approved text. Replace it with approved copy.
-- Add real, verified business email and telephone details to `contact.html`.
-- The contact form is **not yet operational**. It is disabled by default. To enable, create a secure, properly validated server-side HTTPS endpoint that stores enquiries in Google Sheets, protects credentials, is spam-resistant, returns JSON `{ "success": true }` after successful storage, and supports appropriate CORS or same-origin delivery. Then set `enquiryEndpoint` in `assets/config.js` and TEST successful, failed and invalid submissions with real Sheets verification.
-- Review privacy and data handling, legal claims, domain-specific SEO, responsiveness and accessibility before publishing.
-- Transport photographs are illustrative and do not represent company-owned equipment or facilities.
+## Deployment
+This website package does not modify a live repository, GitHub configuration, Cloudflare settings or DNS. Deploy to a preview branch first, preserving existing setup.
+The contact form remains disabled pending testing of a secure Google Sheets backend. Email and phone provide direct contact options. Do not place secrets in `assets/config.js`.
 
 ## Image sources
-Visual in this file was generated with Microsoft Copilot. All six photographs were generated for this website. Fonts load from Google Fonts when online.
+Visual in this file was generated with Microsoft Copilot. Photography is illustrative and does not imply company ownership of vehicles, ships or facilities.
